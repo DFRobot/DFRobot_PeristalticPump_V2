@@ -4,7 +4,7 @@
  * @copyright Copyright (c) 2026 DFRobot Co.Ltd (http://www.dfrobot.com)
  * @license The MIT License (MIT)
  * @author JiaLi(zhixin.liu@dfrobot.com)
- * @version V1.0
+ * @version V1.0.1
  * @date 2026-02-10
  * @url https://github.com/DFRobot/DFRobot_PeristalticPump_V2
  */

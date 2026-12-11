@@ -186,6 +186,7 @@ void setCalPumpEventCallback(CalPumpEventCallback cb);
 
 ## 历史
 - 2026/2/26 - V1.0.0 版本
+- 2026/12/11 - V1.0.1 修正 Arduino 库管理器依赖声明。
 
 ## 创作者
 Written by JiaLi(zhixinliu@dfrobot.com), 2026. (Welcome to our [website](https://www.dfrobot.com/))

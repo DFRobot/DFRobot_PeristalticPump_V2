@@ -187,6 +187,7 @@ void setCalPumpEventCallback(CalPumpEventCallback cb);
 
 ## History
 - 2026/2/26 - Version 1.0.0 released.
+- 2026/12/11 - Version 1.0.1 released. Fixed Library Manager dependency metadata.
 
 ## Credits
 Written by JiaLi(zhixinliu@dfrobot.com), 2026. (Welcome to our [website](https://www.dfrobot.com/))
